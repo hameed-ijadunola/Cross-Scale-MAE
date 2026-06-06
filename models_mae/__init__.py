@@ -13,10 +13,11 @@ from models_mae.MAE_ViT_MsLdLe import MAE_ViT_MsLdLe
 from models_mae.MAE_ViT_MsLdCeCd import MAE_ViT_MsLdCeCd
 from models_mae.MAE_ViT_MsLdLeCd import MAE_ViT_MsLdLeCd
 from .MAE_ViT_Baseline import *
-from .models_mae_cross import *
-from .models_mae_crossv2 import *
-from .models_mae_shunted import *
-from .models_mae_shunted_cross import *
+# Commenting out these for now since I can't find there reference in the codebase, and they are not used in the experiments.
+# from .models_mae_cross import *
+# from .models_mae_crossv2 import *
+# from .models_mae_shunted import *
+# from .models_mae_shunted_cross import *
 
 
 # NOTE: Actual ViT Tiny is: embed_dim=192, depth=12, num_heads=3

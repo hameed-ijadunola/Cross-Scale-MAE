@@ -161,6 +161,7 @@ cython_debug/
 
 out/
 output_dir/
+weights/
 
 .vscode
 .DS_Store
